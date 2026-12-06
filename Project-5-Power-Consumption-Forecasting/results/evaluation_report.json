@@ -1,0 +1,32 @@
+{
+  "summary": {
+    "start_date": "2013-01-01",
+    "end_date": "2017-12-31",
+    "total_days": 1826,
+    "missing_consumption_before": 0,
+    "missing_consumption_after": 0,
+    "mean_gwh": 1360.04,
+    "min_gwh": 902.86,
+    "max_gwh": 1682.0
+  },
+  "adf_statistic": -4.3941,
+  "adf_pvalue": 0.0003040628022763022,
+  "train_days": 1796,
+  "test_days": 30,
+  "best_model": "SARIMA(1,1,1)x(1,1,1,7)",
+  "models": [
+    {
+      "model": "ARIMA(2,1,2)",
+      "mae": 171.28,
+      "rmse": 191.32,
+      "mape_percent": 12.81
+    },
+    {
+      "model": "SARIMA(1,1,1)x(1,1,1,7)",
+      "mae": 109.46,
+      "rmse": 175.04,
+      "mape_percent": 8.74
+    }
+  ],
+  "next_30day_mean_forecast_gwh": 1310.92
+}

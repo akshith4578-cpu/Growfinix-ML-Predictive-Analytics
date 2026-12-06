@@ -1,0 +1,100 @@
+{
+  "summary": {
+    "raw_lines": 9835,
+    "valid_transactions": 9835,
+    "unique_items": 169,
+    "avg_basket_size": 4.41,
+    "max_basket_size": 32,
+    "multi_item_baskets": 7676
+  },
+  "min_support": 0.01,
+  "min_confidence": 0.25,
+  "min_lift": 1.2,
+  "total_frequent_itemsets": 333,
+  "multi_item_frequent_itemsets": 245,
+  "total_rules_found": 168,
+  "top_5_items": [
+    {
+      "item": "whole milk",
+      "support": 0.2555
+    },
+    {
+      "item": "other vegetables",
+      "support": 0.1935
+    },
+    {
+      "item": "rolls/buns",
+      "support": 0.1839
+    },
+    {
+      "item": "soda",
+      "support": 0.1744
+    },
+    {
+      "item": "yogurt",
+      "support": 0.1395
+    }
+  ],
+  "top_10_rules": [
+    {
+      "rule": "citrus fruit, other vegetables -> root vegetables",
+      "support": 0.0104,
+      "confidence": 0.3592,
+      "lift": 3.295
+    },
+    {
+      "rule": "other vegetables, tropical fruit -> root vegetables",
+      "support": 0.0123,
+      "confidence": 0.3428,
+      "lift": 3.1448
+    },
+    {
+      "rule": "beef -> root vegetables",
+      "support": 0.0174,
+      "confidence": 0.3314,
+      "lift": 3.0404
+    },
+    {
+      "rule": "citrus fruit, root vegetables -> other vegetables",
+      "support": 0.0104,
+      "confidence": 0.5862,
+      "lift": 3.0296
+    },
+    {
+      "rule": "root vegetables, tropical fruit -> other vegetables",
+      "support": 0.0123,
+      "confidence": 0.5845,
+      "lift": 3.021
+    },
+    {
+      "rule": "other vegetables, whole milk -> root vegetables",
+      "support": 0.0232,
+      "confidence": 0.3098,
+      "lift": 2.8421
+    },
+    {
+      "rule": "curd, whole milk -> yogurt",
+      "support": 0.0101,
+      "confidence": 0.3852,
+      "lift": 2.7614
+    },
+    {
+      "rule": "other vegetables, yogurt -> root vegetables",
+      "support": 0.0129,
+      "confidence": 0.2974,
+      "lift": 2.7287
+    },
+    {
+      "rule": "other vegetables, yogurt -> tropical fruit",
+      "support": 0.0123,
+      "confidence": 0.2834,
+      "lift": 2.7005
+    },
+    {
+      "rule": "other vegetables, rolls/buns -> root vegetables",
+      "support": 0.0122,
+      "confidence": 0.2864,
+      "lift": 2.6275
+    }
+  ]
+}

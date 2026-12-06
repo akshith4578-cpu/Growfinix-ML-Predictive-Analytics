@@ -1,0 +1,98 @@
+{
+  "disclaimer": "Educational prediction model only. Not a medical diagnostic tool.",
+  "cleaning_summary": {
+    "rows_raw": 303,
+    "rows_cleaned": 303,
+    "duplicates_removed": 0,
+    "missing_values_before": {
+      "ca": 4,
+      "thal": 2
+    },
+    "missing_values_after": 0,
+    "target_distribution": {
+      "0": 164,
+      "1": 139
+    }
+  },
+  "train_samples": 242,
+  "test_samples": 61,
+  "best_model": "Logistic Regression",
+  "models": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.8688524590163934,
+      "precision": 0.8125,
+      "recall": 0.9285714285714286,
+      "f1_score": 0.8666666666666667,
+      "roc_auc": 0.9512987012987013,
+      "confusion_matrix": [
+        [
+          27,
+          6
+        ],
+        [
+          2,
+          26
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n           0     0.9310    0.8182    0.8710        33\n           1     0.8125    0.9286    0.8667        28\n\n    accuracy                         0.8689        61\n   macro avg     0.8718    0.8734    0.8688        61\nweighted avg     0.8766    0.8689    0.8690        61\n"
+    },
+    {
+      "model": "SVM (RBF Kernel)",
+      "accuracy": 0.8688524590163934,
+      "precision": 0.8125,
+      "recall": 0.9285714285714286,
+      "f1_score": 0.8666666666666667,
+      "roc_auc": 0.9437229437229437,
+      "confusion_matrix": [
+        [
+          27,
+          6
+        ],
+        [
+          2,
+          26
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n           0     0.9310    0.8182    0.8710        33\n           1     0.8125    0.9286    0.8667        28\n\n    accuracy                         0.8689        61\n   macro avg     0.8718    0.8734    0.8688        61\nweighted avg     0.8766    0.8689    0.8690        61\n"
+    }
+  ],
+  "top_features_by_logreg_abs_coef": [
+    {
+      "feature": "ca",
+      "label": "Major Vessels (ca)",
+      "logreg_coef": 1.1078975676206029,
+      "svm_perm_importance": 0.06724386724386727
+    },
+    {
+      "feature": "thal",
+      "label": "Thalassemia (thal)",
+      "logreg_coef": 0.6778214891109823,
+      "svm_perm_importance": 0.02593795093795096
+    },
+    {
+      "feature": "sex",
+      "label": "Biological Sex (1=Male)",
+      "logreg_coef": 0.6555631571185634,
+      "svm_perm_importance": 0.003210678210678249
+    },
+    {
+      "feature": "cp",
+      "label": "Chest Pain Type (1-4)",
+      "logreg_coef": 0.5434833116298503,
+      "svm_perm_importance": 0.03499278499278501
+    },
+    {
+      "feature": "exang",
+      "label": "Exercise Induced Angina",
+      "logreg_coef": 0.38364174726358474,
+      "svm_perm_importance": 0.014862914862914871
+    },
+    {
+      "feature": "slope",
+      "label": "ST Slope",
+      "logreg_coef": 0.35407168302120684,
+      "svm_perm_importance": 0.010389610389610412
+    }
+  ]
+}

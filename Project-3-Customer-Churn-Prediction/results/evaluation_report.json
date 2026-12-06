@@ -1,0 +1,105 @@
+{
+  "summary": {
+    "rows": 7043,
+    "columns": 25,
+    "missing_total_charges_fixed": 11,
+    "churn_rate": 0.2654,
+    "churn_counts": {
+      "0": 5174,
+      "1": 1869
+    }
+  },
+  "train_samples": 5634,
+  "test_samples": 1409,
+  "best_model": "XGBoost",
+  "models": [
+    {
+      "model": "Random Forest",
+      "accuracy": 0.7643718949609652,
+      "precision": 0.5386029411764706,
+      "recall": 0.7834224598930482,
+      "f1_score": 0.6383442265795207,
+      "roc_auc": 0.8418378154951045,
+      "confusion_matrix": [
+        [
+          784,
+          251
+        ],
+        [
+          81,
+          293
+        ]
+      ]
+    },
+    {
+      "model": "XGBoost",
+      "accuracy": 0.7501774308019872,
+      "precision": 0.5196428571428572,
+      "recall": 0.7780748663101604,
+      "f1_score": 0.6231263383297645,
+      "roc_auc": 0.8420238187501614,
+      "confusion_matrix": [
+        [
+          766,
+          269
+        ],
+        [
+          83,
+          291
+        ]
+      ]
+    }
+  ],
+  "top_10_xgb_features": [
+    {
+      "feature": "Contract_Month-to-month",
+      "xgb_importance": 0.392137736082077,
+      "rf_importance": 0.11660803958101486
+    },
+    {
+      "feature": "InternetService_Fiber optic",
+      "xgb_importance": 0.08530569076538086,
+      "rf_importance": 0.04569832859786062
+    },
+    {
+      "feature": "OnlineSecurity_No",
+      "xgb_importance": 0.0688508003950119,
+      "rf_importance": 0.061385440299759904
+    },
+    {
+      "feature": "TechSupport_No",
+      "xgb_importance": 0.0390666238963604,
+      "rf_importance": 0.044143701189660066
+    },
+    {
+      "feature": "InternetService_DSL",
+      "xgb_importance": 0.03535736724734306,
+      "rf_importance": 0.014327505944022993
+    },
+    {
+      "feature": "Contract_Two year",
+      "xgb_importance": 0.02935171313583851,
+      "rf_importance": 0.0663126083461581
+    },
+    {
+      "feature": "StreamingMovies_Yes",
+      "xgb_importance": 0.024862870573997498,
+      "rf_importance": 0.0058133995608554015
+    },
+    {
+      "feature": "Contract_One year",
+      "xgb_importance": 0.022878045216202736,
+      "rf_importance": 0.020828317978584362
+    },
+    {
+      "feature": "tenure",
+      "xgb_importance": 0.017056310549378395,
+      "rf_importance": 0.08504006084475736
+    },
+    {
+      "feature": "PaymentMethod_Electronic check",
+      "xgb_importance": 0.015421136282384396,
+      "rf_importance": 0.024444525483505158
+    }
+  ]
+}
